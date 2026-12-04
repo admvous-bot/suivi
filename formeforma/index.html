@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>FOR ME FORMA – Suivi</title>
+<style>body{font-family:system-ui,sans-serif;background:#F6F4F1;color:#3A2A26;display:grid;place-items:center;min-height:100vh;margin:0}</style></head>
+<body><p id="m">Chargement de votre suivi…</p>
+<script>
+fetch('https://script.google.com/macros/s/AKfycbyrvNhTuaOZuCC8ZzvmvJWM--QRSHgpQ65Vf496iWZ9oE4yTe3wQUjs23_dAwf3Po0yKA/exec?api=page',{credentials:'omit'}).then(r=>r.text()).then(h=>{document.open();document.write(h);document.close()})
+.catch(()=>{document.getElementById('m').textContent='Connexion impossible, rechargez la page.'});
+</script></body></html>
